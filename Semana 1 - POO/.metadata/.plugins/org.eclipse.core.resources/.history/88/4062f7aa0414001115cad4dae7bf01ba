@@ -1,0 +1,17 @@
+package Principal;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import Entidad.Alumno;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		List<Alumno> lista = new ArrayList<Alumno>();
+		
+		//agregar alumnos a las lista 
+		lista.add(new Alumno(854217, "Mario", "Jimenez", "Gonzales", 21, "Lic.Mediciona", "Buap"));
+	}
+
+}

@@ -1,0 +1,9 @@
+package Principal;
+
+public interface IMetodos {
+	
+	public void create(Object object);
+	public void read();
+	
+
+}

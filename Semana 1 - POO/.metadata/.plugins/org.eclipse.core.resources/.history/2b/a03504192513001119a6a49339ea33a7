@@ -1,0 +1,14 @@
+package com.mx.ClaseAbstracta;
+
+public class Medico extends Profesionista {
+	
+	private String especialidad;
+	private String consultorio;
+	private double costoConsulta;
+
+	@Override
+	public void trabajar() {
+		System.out.println("Trabajo en turnos nocturnos");
+	}
+
+}

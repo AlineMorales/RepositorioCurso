@@ -1,0 +1,6 @@
+package com.mx.Computadora;
+//para realizar la implementacion de un interface java se usa la plabra reservada implements seguido del 
+//nombre de la interface a implementar
+public class Implementacion implements IMetodos{
+
+}

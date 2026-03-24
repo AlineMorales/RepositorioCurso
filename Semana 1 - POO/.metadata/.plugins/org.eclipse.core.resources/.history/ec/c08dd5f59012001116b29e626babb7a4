@@ -1,0 +1,21 @@
+package com.mx.Herencia;
+
+public class Hijo extends Padre{
+	
+	private String colorOjos;
+	private String altura;
+	
+	public Hijo() {
+		
+	}
+
+	public Hijo(String nombre, String apellido, int edad, String genero, String nacionalidad, String colorOjos,
+			String altura) {
+		super(nombre, apellido, edad, genero, nacionalidad);
+		this.colorOjos = colorOjos;
+		this.altura = altura;
+	}
+	
+	
+
+}

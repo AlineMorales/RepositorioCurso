@@ -1,0 +1,8 @@
+package ImplementacionLista;
+
+public interface interfaceLista {
+	
+	public void create(Object object);
+	public void read();
+
+}

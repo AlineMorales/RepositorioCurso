@@ -1,0 +1,14 @@
+package Principal;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import Entidad.Alumno;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		List<Alumno> lista = new ArrayList<Alumno>();
+	}
+
+}

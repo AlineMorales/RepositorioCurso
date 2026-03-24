@@ -1,0 +1,114 @@
+package com.mx.Computadora;
+
+import java.util.Scanner;
+
+public class Principal {
+	
+	public static void main(String[] args) {
+		//instaciar para crear los obejetos 
+		Computadora compu1 = new Computadora("Dell", "Inspiron", 16, "Intel core i7 8th", 10000.20);
+		Computadora compu2 = new Computadora("Lenovo", "Thinkpad", 32, "Ryzen7", 25000d);
+		Computadora compu3 = new Computadora ("hp", "Pavilion", 12, "Intel core i3 ath", 18000);
+		Computadora compu4 = new Computadora("Lenovo", "Ideapad", 15, "Ryzen 5",18765.30);
+		Computadora compu5 = new Computadora("AlienWare", "Aurora 16", 32, "Intel Core i9 12th Gen ", 34000.50);
+		
+		//instanciar implementacion para poder ocupar sus metodos delcrados
+		Implementacion imp = new Implementacion();
+		
+		//objeto auxiliar
+		Computadora auxC = null;
+		
+		//crear 
+		imp.create(compu1);
+		imp.create(compu2);
+		imp.create(compu3);
+		imp.create(compu4);
+		imp.create(compu5);
+		
+//		//leer
+//		imp.read();
+//		
+//		//buscar 
+//		System.out.println("----------BUSCAR-----------");
+//		auxC = imp.find(1);
+//		System.out.println("Objeto encontrado\n " + auxC );
+//		
+//		//EDITAR
+//		System.out.println("----------EDITAR----------");
+//		auxC = imp.find(2);
+//		auxC.setMarca("prueba");
+//		imp.update(2, compu3);
+//		System.out.println("Objecto editado\n" + auxC);
+//		
+//		//eliminar
+//		System.out.println("----------ELIMINAR----------");
+//		imp.delete(0);
+//		System.out.println("Lista actualizada\n");
+//		imp.read();
+//		
+//		//contar
+//		System.out.println("----------CONTAR-----------");
+//		imp.contar();
+		
+		//CREACION DEL MENU INTERACTIVO 
+		//DELCRACION DE VARIABLES
+		
+		Scanner scan = new Scanner(System.in);
+		int menuP = 0, menuS =0, indice = 0;
+		String marca, modelo, procesador;
+		int ram;
+		double precio;
+		
+		do {
+			System.out.println("**********M E N U**********");
+			System.out.println("1.- CREATE");
+			System.out.println("2.- READ");
+			System.out.println("3.- UPDATE");
+			System.out.println("4.- DELETE");
+			System.out.println("5.- FIND");
+			System.out.println("6.- COUNT");
+			System.out.println("7.- EXIT");
+			System.out.println("---ELIGE UN OPCION DENTRO DEL MENU---");
+			//Declaracion del bloque TryCatch para evitar  que el programa se detenga si el usuario 
+			//intriduce valores no numericos
+			try {
+				menuP = scan.nextInt(); //espera que la accciojn o entrada de usuario sea entero 
+				scan.nextLine(); //especificando que una vez reciba salte a la sigueinte linea . 
+				
+				switch(menuP) {
+				case 1:
+					System.out.println("<<<<<<<<<<C R E A T E>>>>>>>>>>");
+					System.out.println("Ingresa los siguientes datos para registrar la computadora");
+					
+					System.out.println("Marca:");
+					marca = scan.nextLine();
+					
+					System.out.println("Modelo:");
+					modelo = scan.nextLine();
+					
+					System.out.println("Ram:");
+					ram = scan.nextInt();
+					scan.nextLine();
+					
+					System.out.println("Procesador:");
+					procesador = scan.nextLine();
+					
+					System.out.println("Precio:");
+					precio = scan.nextDouble();
+					scan.nextLine();
+					
+					//intancias con los valores recibidos el objeto 
+					auxC = new Computadora(marca, modelo, ram, procesador, precio);
+					
+					//guardar 
+					imp.create(auxC);
+					
+					
+				}
+			}catch(Exception e) {
+				
+			}
+		}while(menuP != 7);
+	}
+
+}

@@ -1,0 +1,11 @@
+package Entidades;
+
+public class Fruta {
+	
+	private String nombre; //clave
+	private String color;
+	private double peso;
+	private double precio;
+	private String temporada;
+
+}

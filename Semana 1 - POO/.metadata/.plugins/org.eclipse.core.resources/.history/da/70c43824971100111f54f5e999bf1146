@@ -1,0 +1,11 @@
+package com.mx.Computadora;
+
+public class Principal {
+	
+	public static void main(String[] args) {
+		//instaciar para crear los obejetos 
+		Computadora compu1 = new Computadora("Dell", "Inspiron", 16, "Intel core i7 8th", 10000.20);
+		
+	}
+
+}

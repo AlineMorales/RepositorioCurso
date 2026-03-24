@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.mx.Celulares.Celular"/>
+    <fullyQualifiedTypeName name="com.mx.Computadora.Implementacion"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="com.mx.Computadora.Computadora"/>
+    <fullyQualifiedTypeName name="jdk.internal.misc.FileSystemOption"/>
+    <fullyQualifiedTypeName name="java.util.InputMismatchException"/>
+    <fullyQualifiedTypeName name="java.lang.Exception"/>
+    <fullyQualifiedTypeName name="com.mx.Empleado.Empleado"/>
+    <fullyQualifiedTypeName name="Entidades.Videojuego"/>
+    <fullyQualifiedTypeName name="Principal.IMetodos"/>
+    <fullyQualifiedTypeName name="java.util.HashMap"/>
+    <fullyQualifiedTypeName name="Implementacion.ImplementacionGenerica"/>
+    <fullyQualifiedTypeName name="Entidades.Fruta"/>
+    <fullyQualifiedTypeName name="Implementacion.ImplementacionFruta"/>
+    <fullyQualifiedTypeName name="ImplementacionLista.interfaceLista"/>
+    <fullyQualifiedTypeName name="ImplementacionLista.ImpListaGenerica"/>
+    <fullyQualifiedTypeName name="ImplementacionLista.ImpJuguete"/>
+    <fullyQualifiedTypeName name="Entidades.Juguete"/>
+    <fullyQualifiedTypeName name="com.mx.Herencia.Hijo"/>
+    <fullyQualifiedTypeName name="com.mx.ClaseAbstracta.Profesionista"/>
+    <fullyQualifiedTypeName name="com.mx.ClaseAbstracta.Medico"/>
+    <fullyQualifiedTypeName name="com.mx.ClaseAbstracta.Abogado"/>
+    <fullyQualifiedTypeName name="Entidades.Deportivo"/>
+    <fullyQualifiedTypeName name="Entidades.PickUp"/>
+    <fullyQualifiedTypeName name="Entidades.Turismo"/>
+    <fullyQualifiedTypeName name="Entidades.Vehiculo"/>
+    <fullyQualifiedTypeName name="EstaticosYConstantes.Principal"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="Entidad.Alumno"/>
+    <fullyQualifiedTypeName name="Principal.ISaludo"/>
+</qualifiedTypeNameHistroy>

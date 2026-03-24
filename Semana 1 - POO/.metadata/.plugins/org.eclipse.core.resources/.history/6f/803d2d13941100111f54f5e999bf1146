@@ -1,0 +1,37 @@
+package com.mx.Computadora;
+//para realizar la implementacion de un interface java se usa la plabra reservada implements seguido del 
+//nombre de la interface a implementar
+public class Implementacion implements IMetodos{
+
+	@Override //anotacion indica que estamos realizadando una sobreescritura de metodo, osea cambiando el 
+	//comportamiento incial de el metodo 
+	public void create(Computadora computadora) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void read() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void update(int indice, Computadora computadora) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void delete(int indice) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Computadora find(int indice) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

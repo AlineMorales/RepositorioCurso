@@ -1,0 +1,17 @@
+package com.mx.Celulares;
+
+public class Celular {
+	
+	/*definicion de los atributos:caracteristicas que definen al objeto
+	 * generalmente se declaran en private o protected(si usaremos herencia)
+	 */
+	private String marca; //String es el tipo de dato, y es de tipo cadena
+	private String modelo;
+	private String imei;
+	private String color;
+	private double precio;//double es para menejar numeros con decimales
+	//existent tambien int para numeros enteros, long para numeros demasiado largos
+	//entre otro tipo de datos
+	
+
+}

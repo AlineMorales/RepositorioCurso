@@ -1,0 +1,45 @@
+package com.mx.Empleado;
+
+public class Impleamentacion implements IMetodos{
+	
+	//Declaracion de HashMap como estrutura de datos
+	/*sintaxis
+	 * HashMap<Clave, Valor> nombreHash = HashMap<Clave, Valor>
+	 * HashMap -> se importa de la libreria de java.util
+	 * <> -> operador diamante
+	 * Clave -> KeyDataType : clase contenedora  del dato primitivo de mi clave
+	 * Valor -> ValueDataType: El nombre de la clase 
+	 * nombreHash -> nombre del hash y es asignado por el progrmador
+	 * new -> manda a llamar al constructor  */
+
+	@Override
+	public void create(Empleado empleado) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void read() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void update(Empleado empleado) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void delete(Empleado empleado) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Empleado find(Empleado empleado) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

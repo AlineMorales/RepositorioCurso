@@ -1,0 +1,39 @@
+package ImplementacionLista;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class ImpListaGenerica implements interfaceLista{
+	//declaracionde una liusta generica 
+	protected List<Object> lista = new ArrayList<Object>();
+
+	@Override
+	public void create(Object object) {
+		lista.add(object);
+	}
+
+	@Override
+	public void read() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void update(int index, Object object) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void delete(int index) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void find(int index) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

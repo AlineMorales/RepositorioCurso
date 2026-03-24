@@ -1,0 +1,11 @@
+package com.mx.Computadora;
+
+public class Computadora {
+
+	//declaracion de atrbutos
+	private String marca;
+	private String modelo;
+	private int ram;
+	private String procesador;
+	private double precio;
+}

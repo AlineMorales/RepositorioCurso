@@ -1,0 +1,14 @@
+package Entidades;
+
+public class Vehiculo {
+	private String marca; 
+	private String subMarca; 
+	private String modelo;
+	
+	//metodo personalizado 
+	public String mostrarDatos() {
+		return "Automovil:\n" + "Marca: " + this.marca + "\nsubMarca: " + this.subMarca +
+				"\nModelo: " + this.modelo;
+	}
+
+}

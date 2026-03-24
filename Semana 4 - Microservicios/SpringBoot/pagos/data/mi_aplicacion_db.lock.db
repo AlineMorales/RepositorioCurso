@@ -1,0 +1,6 @@
+#FileLock
+#Fri Mar 20 16:07:34 CST 2026
+server=192.168.1.77\:51012
+hostName=192.168.1.77
+method=file
+id=19d0d4a16dfd7dbd962cd18206dd33fb4f054a29563

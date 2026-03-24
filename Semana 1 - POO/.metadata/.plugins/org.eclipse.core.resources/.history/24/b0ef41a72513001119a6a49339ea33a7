@@ -1,0 +1,8 @@
+package com.mx.ClaseAbstracta;
+
+public class Principal {
+	
+	//intancia de medico
+	Medico medico = new Medico("Jose", "Huerta", 29, 521427447, "UNAM", 5, "Familiar", "colita de rana", 700);
+
+}

@@ -1,0 +1,17 @@
+package com.mx.Celulares;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		// metodo que nos permite ejecutar el programa, y nos permite visualizar en 
+		//una consola acciones que indiquemoss 
+		
+		//intanciar, crear un objeto con la clase que define el objeto 
+		//llamamos el constructor paramtrizados con la palbra resevada new, y poder
+		//definir mi objeto, y automaticamente cel1, puede usar todos lo metodos 
+		//delcrados en la clase de Celular
+		Celular cel1 = new Celular("Huawei", "P30", "1247854257", "Negro", 1500.50);
+
+	}
+
+}

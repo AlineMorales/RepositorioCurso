@@ -1,0 +1,12 @@
+package EstaticosYConstantes;
+
+public class Prueba {
+
+	public static void main(String[] args) {
+		
+		//Instranciar Principal
+		Principal obj = new Principal();
+
+	}
+
+}

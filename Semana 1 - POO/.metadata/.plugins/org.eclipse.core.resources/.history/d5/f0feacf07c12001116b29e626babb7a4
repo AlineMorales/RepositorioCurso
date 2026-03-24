@@ -1,0 +1,24 @@
+package Principal;
+
+import Entidades.Fruta;
+import Implementacion.ImplementacionFruta;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		//instanciar Fruta
+		Fruta f1 = new Fruta("Mango", "amarillo", 1, 20, "verano");
+		Fruta f2 = new Fruta("Sandia", "verde", 1, 15, "Todo el anio");
+		Fruta f3 = new Fruta("Mandarina", "naranja", 1, 25, "Otoño");
+		
+		//implementacion
+		ImplementacionFruta impF = new ImplementacionFruta();
+		
+		Fruta auxF = null;
+		
+		//guardar
+		impF.create(f1.getNombre(), f1);
+
+	}
+
+}

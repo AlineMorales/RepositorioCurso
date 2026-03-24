@@ -1,0 +1,12 @@
+package Entidades;
+
+public class Turismo extends Vehiculo{
+	
+	private String noAsientos;
+	
+	public String mostrarDatos() {
+		return "Automovil:\n" + "Marca: " + this.marca + "\nsubMarca: " + this.subMarca +
+				"\nModelo: " + this.modelo + "\nNumero de asientos: " + this.noAsientos;
+	}
+
+}

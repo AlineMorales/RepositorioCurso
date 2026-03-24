@@ -1,0 +1,13 @@
+package Polimorfismo;
+
+import Entidades.Vehiculo;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		//generar un array(arreglo)
+		Vehiculo[]veh = new Vehiculo[4];
+
+	}
+
+}

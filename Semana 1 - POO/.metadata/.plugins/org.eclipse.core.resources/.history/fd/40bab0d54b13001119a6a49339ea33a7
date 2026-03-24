@@ -1,0 +1,17 @@
+package EstaticosYConstantes;
+
+public class Principal {
+	
+	//miembro Estatico: Metodos o atrbutos que se asocian a una clase en lugar de una instancias
+	//mimbros constantes: son variables que durante la ejecucion no cambian 
+	
+	//miembro estatico:Variable asocioada a una clase
+	public static String frase1 = "Miembro estatico";
+
+	public static void main(String[] args) {
+		
+		
+
+	}
+
+}

@@ -1,0 +1,16 @@
+package com.mx.ClaseAbstracta;
+//abstract entiende, como una claase abtracta y esta clase no se puede instanciar, solo heredar
+public abstract class Profesionista {
+	protected String nombre;
+	protected String apellido;
+	protected int edad;
+	protected int cedula;
+	protected String universidad;
+	protected int experiencia;
+	
+	//metodo conscreto 
+	public void cobrar(String trabajo, double sueldo) {
+		System.out.println("Trabajo como: " + trabajo + " y me pagan: " + sueldo);
+	}
+
+}

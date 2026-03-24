@@ -1,0 +1,43 @@
+package com.mx.Computadora;
+//para realizar la implementacion de un interface java se usa la plabra reservada implements seguido del 
+//nombre de la interface a implementar
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Implementacion implements IMetodos{
+	//declaracion de una lista
+	List<Computadora> lista = new ArrayList<Computadora>();
+
+	@Override //anotacion indica que estamos realizadando una sobreescritura de metodo, osea cambiando el 
+	//comportamiento incial de el metodo 
+	public void create(Computadora computadora) {
+		lista.add(computadora);
+		
+	}
+
+	@Override
+	public void read() {
+		System.out.println(lista);
+		
+	}
+
+	@Override
+	public void update(int indice, Computadora computadora) {
+		lista.set(indice, computadora);
+		
+	}
+
+	@Override
+	public void delete(int indice) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Computadora find(int indice) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

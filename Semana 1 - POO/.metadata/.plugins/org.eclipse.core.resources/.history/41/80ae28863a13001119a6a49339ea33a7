@@ -1,0 +1,12 @@
+package Entidades;
+
+public class PickUp extends Vehiculo{
+	
+	private String capacidadCarga;
+	
+	public String mostrarDatos() {
+		return "Automovil:\n" + "Marca: " + this.marca + "\nsubMarca: " + this.subMarca +
+				"\nModelo: " + this.modelo;
+	}
+
+}

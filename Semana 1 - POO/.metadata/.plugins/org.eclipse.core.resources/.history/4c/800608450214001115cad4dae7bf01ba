@@ -1,0 +1,12 @@
+package Entidad;
+
+public class Alumno {
+	private int matricula;
+	private String nombre;
+	private String aPaterno;
+	private String aMaterno;
+	private int edad;
+	private String carrera;
+	private String universidad;
+
+}

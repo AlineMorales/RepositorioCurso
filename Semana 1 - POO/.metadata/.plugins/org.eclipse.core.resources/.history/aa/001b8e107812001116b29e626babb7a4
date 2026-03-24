@@ -1,0 +1,12 @@
+package Entidades;
+
+public class Juguete {
+	
+	private Long sku; //clave
+	private String nombre;
+	private String fabricante;
+	private String color;
+	private double precio;
+	private String edades;
+
+}
